@@ -1,0 +1,10 @@
+Lo mas importante para un desarrollador es saber dominar la terminal para tener el control
+total de sus proyectos a velocidad de rayo.Aunque al principio asuste porque estamos acostumbrados 
+a dar clic y arrastrar carpetas, usarla es el verdadero superpoder para programar de forma eficiente.
+Primero, te ahorra muchísimo tiempo: en vez de perder segundos abriendo ventanas,tiras un comando
+corto y creas, mueves o borras archivos al instante sin despegar las manos del teclado.
+Segundo, te hace dominar Git y GitHub como un pro, ya que el control de versiones del
+se maneja de forma natural cuando entiendes exactamente en qué carpeta estás parado.Además, te
+permite automatizar tareas aburridas (como crear diez carpetas en un milisegundo) y es tu pase libre
+para manejar servidores en la nube, donde no existen las ventanas ni el ratón. En resumen, usar
+la terminal es pura eficiencia, autonomía y velocidad para llevar tus proyectos al siguiente nivel.
